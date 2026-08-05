@@ -1,0 +1,9 @@
+.env
+.token_cache.bin
+onenote_export/
+onenote_export_manual_test_backup/
+run.log
+run.log.*
+run_attempt.log
+__pycache__/
+*.pyc
